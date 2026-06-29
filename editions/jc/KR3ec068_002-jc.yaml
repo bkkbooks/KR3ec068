@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR3ec068/jc/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 豆卷甘平解毒宣風濕筋脈舒攣逐水邪豆卷即黑豆浸水中生芽者也其性味功用與黑豆大同然其浸水生芽則有生髮之氣故亦能解表黑豆本入腎腎者主水再以水浸生芽宜乎治上下表里水濕之邪無遺蘊矣至於宣風解毒乃豆之本性能舒筋者亦因水濕所困耳
+  hash: sha256:77f1fdc67f99ba66f19a463f0f069a127261a008386592639440f5753df0b80b
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ec068_jc_NaN-d12.d4.d10.h1s1}
+  - {type: 'tls:div-end', offset: 107, content: '', id: KR3ec068_jc_000-d12.d4d10}
+  - {type: 'tls:div-start', offset: 107, content: '', id: KR3ec068_jc_000-d12.d4d11, level: 3, head_text: 赤小豆}
+metadata:
+  title: 本草便讀
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec068.xml
+hash: sha256:66ab5d4c7ed261d8fbfd280ef4520a7438233c73e5cd97d2725f89de68092a12
